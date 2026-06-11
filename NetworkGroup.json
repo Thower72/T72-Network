@@ -4,4 +4,9 @@
     "x": 575.5,
     "y": 250
   }
+  "Window": {
+    "Name": "Game",
+    "width": 1115,
+    "height": 500
+  }
 }
